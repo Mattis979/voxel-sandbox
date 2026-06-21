@@ -1,0 +1,23 @@
+{
+  "name": "voxel-sandbox",
+  "version": "0.1.0",
+  "description": "A 3D voxel sandbox game with multiplayer support",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "vite",
+    "dev:server": "node --watch server/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "three": "^r128",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-basic-ssl": "^1.0.0",
+    "concurrently": "^8.2.2"
+  }
+}
